@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #74ebd5, #ACB6E5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #0b1220;
+}
+
+.card {
+  background: rgba(255,255,255,0.95);
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  max-width: 480px;
+  width: 90%;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #0b1220;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #0b69ff;
+  box-shadow: 0 0 8px rgba(11,105,255,0.3);
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #0b69ff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #094ccf;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+.result {
+  margin-top: 15px;
+}
+
+.city {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.meta {
+  margin-top: 8px;
+  font-size: 1.1rem;
+  color: #344154;
+}
+
+.small {
+  font-size: 0.9rem;
+  color: #556;
+}
+
+.error {
+  margin-top: 12px;
+  color: #9b1c1c;
+  background: #ffecec;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+  vertical-align: middle;
+  margin-left: 10px;
+}
+
+#loading {
+  margin-left: 10px;
+  color: #1f6feb;
+  font-weight: 500;
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: #556;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease forwards;
+}

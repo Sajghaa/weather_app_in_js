@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Weather App</h1>
+    
+    <div class="controls">
+      <input id="cityInput" type="text" placeholder="Enter city name..." aria-label="City name">
+      <button id="searchBtn">Search</button>
+      <span id="loading" hidden>Loading...</span>
+    </div>
+
+    <section id="output">
+      <div id="resultContainer" hidden>
+        <div class="city" id="cityName"></div>
+        <div class="meta">
+          <span id="temp"></span> • <span id="condition"></span>
+          <img id="icon" class="icon" alt="weather icon" src="" hidden>
+        </div>
+        <div class="meta small">Humidity: <span id="humidity"></span>%</div>
+      </div>
+      <div id="errorContainer" class="error" hidden></div>
+    </section>
+    
+    <footer>Tip: Press Enter to search. Powered by OpenWeatherMap.</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
